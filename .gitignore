@@ -1,0 +1,22 @@
+# Root ignore
+node_modules/
+.env
+firebase-service-account.json
+google-services.json
+GoogleService-Info.plist
+*.log
+dist/
+build/
+.expo/
+android/
+ios/
+.idea/
+.vscode/
+
+# Ignore nested node_modules
+**/node_modules/
+**/.env
+**/android/
+**/ios/
+**/dist/
+**/build/
